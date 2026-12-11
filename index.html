@@ -6,31 +6,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Spendrax — My apps</title>
   <meta name="description" content="All the apps I've made, in one place. Tap one to open it.">
-  <meta name="theme-color" content="#15131c">
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <meta name="theme-color" content="#fbf6ec">
+  <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
-  <header>
-    <h1>My apps</h1>
+  <header class="hero">
+    <p class="kicker">Spendrax</p>
+    <h1>Little apps, made by hand.</h1>
     <p>Everything I've built, in one place. Tap one to open it.</p>
+    <img src="img/hero.svg" alt="" width="600" height="260">
   </header>
 
   <main>
-    <section aria-labelledby="pro-title">
-      <h2 class="section-title" id="pro-title">Professional</h2>
+    <section id="pro" aria-labelledby="pro-title">
+      <div class="section-head">
+        <p class="kicker">At work</p>
+        <h2 id="pro-title">Professional</h2>
+      </div>
       <div class="cards" id="pro-apps"></div>
     </section>
-    <section aria-labelledby="personal-title">
-      <h2 class="section-title" id="personal-title">Personal projects</h2>
+    <section id="personal" aria-labelledby="personal-title">
+      <div class="section-head">
+        <p class="kicker">Just for fun</p>
+        <h2 id="personal-title">Personal projects</h2>
+      </div>
       <div class="cards" id="apps"></div>
     </section>
   </main>
 
   <footer>
+    <p>Thanks for stopping by.</p>
     <a href="https://github.com/Spendrax">Made by Spendrax · GitHub</a>
   </footer>
 
-  <script src="js/apps.js?v=4"></script>
-  <script src="js/main.js?v=4"></script>
+  <script src="js/apps.js?v=5"></script>
+  <script src="js/main.js?v=5"></script>
 </body>
 </html>
