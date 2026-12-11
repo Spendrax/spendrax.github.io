@@ -48,7 +48,9 @@ section { padding: 2.5rem 1rem; border-top: 1px solid var(--line); }
   text-decoration: none;
   transition: transform .15s, box-shadow .15s;
 }
-.card:hover, .card:focus-visible { transform: translateY(-2px); box-shadow: 0 6px 0 -2px var(--accent); }
+/* hover only on mouse devices: on phones :hover sticks after a tap */
+@media (hover: hover) { .card:hover { transform: translateY(-2px); box-shadow: 0 6px 0 -2px var(--accent); } }
+.card:focus-visible { transform: translateY(-2px); box-shadow: 0 6px 0 -2px var(--accent); }
 .card:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
 .card img { width: 56px; height: 56px; border-radius: 12px; display: block; border: 1px solid var(--line); }
