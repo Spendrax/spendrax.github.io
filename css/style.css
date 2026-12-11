@@ -25,7 +25,9 @@ header { text-align: center; margin-bottom: 2rem; }
 h1 { margin: 0 0 .4rem; font-size: 2rem; }
 header p { margin: 0; color: var(--muted); }
 
-main { display: grid; gap: .9rem; }
+main section + section { margin-top: 2rem; }
+.section-title { margin: 0 0 .8rem; font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.cards { display: grid; gap: .9rem; }
 
 .card {
   display: grid;
@@ -45,7 +47,7 @@ main { display: grid; gap: .9rem; }
 .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
 .card img { border-radius: 14px; display: block; }
-.card h2 { margin: 0 0 .25rem; font-size: 1.1rem; }
+.card h3 { margin: 0 0 .25rem; font-size: 1.1rem; }
 .card p { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.35; }
 
 .open {

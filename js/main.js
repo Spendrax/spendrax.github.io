@@ -1,4 +1,4 @@
-// Builds one card per app from APPS (js/apps.js).
+// Builds one card per app from APPS and PRO_APPS (js/apps.js).
 function appCard(app) {
   const card = document.createElement("a");
   card.className = "card";
@@ -12,7 +12,7 @@ function appCard(app) {
   icon.height = 64;
 
   const text = document.createElement("div");
-  const name = document.createElement("h2");
+  const name = document.createElement("h3");
   name.textContent = app.name;
   const blurb = document.createElement("p");
   blurb.textContent = app.blurb;
@@ -27,6 +27,5 @@ function appCard(app) {
   return card;
 }
 
-document.getElementById("apps").append(
-  ...APPS.map(appCard)
-);
+document.getElementById("pro-apps").append(...PRO_APPS.map(appCard));
+document.getElementById("apps").append(...APPS.map(appCard));

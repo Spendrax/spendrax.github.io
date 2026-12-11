@@ -51,3 +51,14 @@ const APPS = [
     color: "#3f9b5b",
   },
 ];
+
+// Work projects, shown in the Professional section above the personal apps.
+const PRO_APPS = [
+  {
+    name: "Residago",
+    blurb: "Activity tracking and statistics for residential care homes (CHSLD, RPA): attendance, reports and activity planning.",
+    url: "https://residago.com/",
+    icon: "https://residago.com/apple-touch-icon.png",
+    color: "#4a86a8",
+  },
+];
