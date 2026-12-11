@@ -36,4 +36,18 @@ const APPS = [
     icon: "/Side-Quest/icon-192.png",
     color: "#ec4899",
   },
+  {
+    name: "Character Forge",
+    blurb: "A D&D 5e character builder: lineage, class, spells, items and a pixel-art figure.",
+    url: "/character-forge/",
+    icon: "icons/character-forge.png",
+    color: "#c0453a",
+  },
+  {
+    name: "The Yearly Games",
+    blurb: "A Hunger Games-style simulator for our yearly game with friends.",
+    url: "https://yearlygames.maximetoussaint.com",
+    icon: "icons/yearly-games.png",
+    color: "#3f9b5b",
+  },
 ];
