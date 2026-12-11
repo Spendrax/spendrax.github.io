@@ -1,0 +1,39 @@
+// The list of apps shown on the page. To add one, copy a block and change it.
+// color = the app's own theme color, used for the card's accent.
+const APPS = [
+  {
+    name: "My Bookshelf",
+    blurb: "A cozy room for every book you read. Log, rate, scan barcodes and set reading goals.",
+    url: "/Bookshelf/",
+    icon: "/Bookshelf/icon-192.png",
+    color: "#c08a52",
+  },
+  {
+    name: "My Gameshelf",
+    blurb: "Your games on the rack: ratings, notes, hours played, stats and goals.",
+    url: "/My-Gameshelf/",
+    icon: "/My-Gameshelf/icon-192.png",
+    color: "#8b5cf6",
+  },
+  {
+    name: "My Writershelf",
+    blurb: "The books you're writing, on an attic shelf: word counts, daily goals and streaks.",
+    url: "/My-Writershelf/",
+    icon: "/My-Writershelf/icon-192.png",
+    color: "#d9a066",
+  },
+  {
+    name: "Rx Notes",
+    blurb: "A medication dictionary for nursing students, in English and French, with flashcards.",
+    url: "/Rx-Notes/",
+    icon: "/Rx-Notes/icon.svg",
+    color: "#14b8a6",
+  },
+  {
+    name: "Side Quest",
+    blurb: "Send your partner missions on a live map. Sign-in required.",
+    url: "/Side-Quest/",
+    icon: "/Side-Quest/icon-192.png",
+    color: "#ec4899",
+  },
+];
